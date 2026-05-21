@@ -1,0 +1,38 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Streamlit cache
+.streamlit/
+
+# macOS system files
+.DS_Store
+
+# Environment variables
+.env
+
+# IDE settings
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Build files
+build/
+dist/
+
+# Temporary files
+*.tmp
+
+# ML cache files
+*.joblib
